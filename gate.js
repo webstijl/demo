@@ -4,6 +4,9 @@ var ADMIN='b6399048e8c4e07202f141a17b403aa50984aacf43a9985e7c41f2dbb918fa71';
 var DEMOS=['cleanatoffice','clemys','markussen','markussen-2','murami'];
 var slug=(location.pathname.split('/').filter(Boolean)[0]||'').toLowerCase();
 if(DEMOS.indexOf(slug)<0) return;
+/* Tijdelijk open zonder wachtwoord tot deze datum; daarna gaat het slot vanzelf terug dicht. */
+var OPEN_TOT={'murami':'2027-01-04T11:00:00+01:00'};
+if(OPEN_TOT[slug]&&new Date()<new Date(OPEN_TOT[slug])) return;
 var WA='https://wa.me/32487640387?text='+encodeURIComponent('Hallo Koen, ik wil graag de demo van mijn nieuwe website nog eens bekijken.');
 var css=document.createElement('style');
 css.textContent='html.wst-lock body>*:not(#wst-gate){display:none!important}html.wst-lock,html.wst-lock body{overflow:hidden!important;background:#0f1012!important}'+
