@@ -63,23 +63,33 @@ header{position:sticky;top:0;z-index:50;background:var(--creme);border-bottom:1p
 .es-mknop{display:none}.es-mtel{display:none;width:46px;height:46px;border-radius:50%;background:var(--roze);color:var(--roze-d);place-items:center}
 .es-burger{display:none;width:46px;height:46px;border-radius:50%;border:1px solid var(--rand);background:#fff;color:var(--ink);cursor:pointer;place-items:center}.es-burger svg.i{width:22px;height:22px}
 /* hero */
-.es-hero{position:relative;min-height:calc(100vh - 160px);min-height:calc(100svh - 160px);display:flex;align-items:center;padding:60px 0 120px;background:radial-gradient(ellipse at 85% 30%,#F3E2BE 0%,rgba(243,226,190,0) 55%),radial-gradient(ellipse at 10% 90%,#F6E4DF 0%,rgba(246,228,223,0) 50%),var(--creme);overflow:hidden}
-.es-hero .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:60px;align-items:center}
-.es-hero .es-ey{font-size:2.4rem}
-.es-hero h1{font-size:clamp(2.8rem,5.2vw,4.7rem);line-height:1.02}
-.es-hero h1 em{font-style:normal;color:var(--goud)}
-.es-hero p.sub{color:var(--muted);font-size:1.15rem;margin-top:22px;max-width:540px}
-.es-hero-cijfers{display:flex;gap:28px;margin-top:38px;padding-top:28px;border-top:1px solid var(--rand)}
-.es-hero-cijfers div b{display:block;font-family:var(--fh);font-size:2rem;line-height:1;color:var(--ink)}
-.es-hero-cijfers div span{font-size:.9rem;color:var(--muted)}
-.es-hbeeld{position:relative;height:min(640px,calc(100svh - 240px));min-height:520px}
-.es-hbeeld .groot{position:absolute;right:0;top:0;width:82%;height:100%;object-fit:cover;border-radius:300px 300px var(--r) var(--r);box-shadow:0 40px 80px -40px rgba(59,47,39,.6)}
-.es-hbeeld .rond{position:absolute;left:0;bottom:8%;width:40%;aspect-ratio:1;object-fit:cover;border-radius:50%;border:10px solid var(--creme);box-shadow:0 30px 60px -30px rgba(59,47,39,.6)}
-.es-hchip{position:absolute;background:#fff;border-radius:18px;padding:14px 18px;display:flex;gap:12px;align-items:center;box-shadow:0 20px 40px -20px rgba(59,47,39,.45);font-size:.92rem;line-height:1.3}
+.es-hero{position:relative;min-height:calc(100vh - 116px);min-height:calc(100svh - 116px);display:flex;align-items:center;padding:90px 0 150px;background:#3b2c21 url('https://www.essentielle-beauty.be/files/image_stack_img-191.jpg') center 55%/cover;color:#fff;overflow:hidden}
+.es-hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(43,31,23,.88) 0%,rgba(43,31,23,.62) 45%,rgba(43,31,23,.15) 100%),linear-gradient(0deg,rgba(43,31,23,.55) 0%,rgba(43,31,23,0) 40%)}
+.es-hero .wrap{position:relative}
+.es-hero-in{max-width:680px}
+.es-hero .es-ey{font-size:2.6rem;color:var(--goud-l)}.es-hero .es-ey::after{background:var(--goud-l)}
+.es-hero h1{font-size:clamp(3rem,6.2vw,5.6rem);line-height:1;color:#fff}
+.es-hero h1 em{font-style:normal;color:var(--goud-l)}
+.es-hero p.sub{color:rgba(255,255,255,.85);font-size:1.2rem;margin-top:24px;max-width:560px}
+.es-hero .es-lijn{border-color:rgba(255,255,255,.6);color:#fff;background:rgba(255,255,255,.08)}.es-hero .es-lijn:hover{background:#fff;color:var(--ink)}
+.es-greview{display:inline-flex;align-items:center;gap:14px;margin-top:40px;background:rgba(255,255,255,.96);color:var(--ink);border-radius:18px;padding:12px 20px 12px 14px;box-shadow:0 24px 50px -24px rgba(0,0,0,.6)}
+.es-greview .g{width:44px;height:44px;border-radius:50%;background:#fff;border:1px solid #eee;display:grid;place-items:center;flex-shrink:0}
+.es-greview .g svg{width:24px;height:24px}
+.es-greview b{font-family:var(--fh);font-size:1.7rem;line-height:1}
+.es-greview .st{color:#F4B400;letter-spacing:2px;font-size:1.05rem;line-height:1}
+.es-greview small{display:block;color:var(--muted);font-size:.85rem;margin-top:3px}
+.es-greview .rij{display:flex;align-items:center;gap:8px}
+.es-hchip2{position:absolute;right:24px;top:62%;background:rgba(255,255,255,.95);color:var(--ink);border-radius:18px;padding:14px 18px;display:flex;gap:12px;align-items:center;box-shadow:0 20px 40px -20px rgba(0,0,0,.5);font-size:.92rem;line-height:1.3}
+.es-hchip2 .ic{width:42px;height:42px;border-radius:50%;background:var(--roze);color:var(--roze-d);display:grid;place-items:center}
+.es-hchip2 b{display:block;font-weight:500;font-size:.98rem}
+.es-hbeeld{position:relative;height:600px}
+.es-hbeeld .groot{position:absolute;right:0;top:0;width:82%;height:100%;object-fit:cover;border-radius:300px 300px var(--r) var(--r);box-shadow:0 40px 80px -40px rgba(0,0,0,.7)}
+.es-hbeeld .rond{position:absolute;left:0;bottom:8%;width:40%;aspect-ratio:1;object-fit:cover;border-radius:50%;border:10px solid var(--mokka);box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
+.es-hchip{position:absolute;background:#fff;color:var(--ink);border-radius:18px;padding:14px 18px;display:flex;gap:12px;align-items:center;box-shadow:0 20px 40px -20px rgba(0,0,0,.55);font-size:.92rem;line-height:1.3}
 .es-hchip .ic{width:42px;height:42px;border-radius:50%;background:var(--roze);color:var(--roze-d);display:grid;place-items:center;flex-shrink:0}
 .es-hchip b{display:block;font-weight:500;font-size:.98rem}
 .es-hchip.c1{left:4%;top:12%}.es-hchip.c2{right:-2%;bottom:14%}
-.es-hlogo{position:absolute;right:8%;top:-4%;width:120px;height:120px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 20px 40px -20px rgba(59,47,39,.45)}.es-hlogo img{width:92px}
+.es-hlogo{position:absolute;right:8%;top:-4%;width:120px;height:120px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 20px 40px -20px rgba(0,0,0,.55)}.es-hlogo img{width:92px}
 /* troevenbalk */
 .es-troef{position:relative;z-index:2;margin-top:-70px}
 .es-troef .wrap{background:#fff;border-radius:var(--r);box-shadow:0 30px 60px -36px rgba(59,47,39,.5);display:grid;grid-template-columns:repeat(4,1fr)}
@@ -104,12 +114,12 @@ header{position:sticky;top:0;z-index:50;background:var(--creme);border-bottom:1p
 .es-band .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:center;position:relative}
 .es-band h2{color:#fff}.es-band .es-ey{color:var(--goud-l)}.es-band .es-ey::after{background:var(--goud-l)}
 .es-band .es-lead{color:rgba(255,255,255,.78)}
-.es-band-foto{position:relative}
-.es-band-foto img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r)}
-.es-band-foto .tag{position:absolute;left:24px;bottom:24px;background:rgba(255,255,255,.95);color:var(--ink);border-radius:999px;padding:10px 18px;font-weight:500;display:inline-flex;gap:8px;align-items:center}.es-band-foto .tag svg.i{color:var(--goud)}
-.es-band-lijst{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:28px}
-.es-band-lijst div{display:flex;gap:12px;align-items:center;background:rgba(255,255,255,.07);border:1px solid rgba(231,205,147,.22);border-radius:16px;padding:14px 16px;font-weight:500}
-.es-band-lijst svg.i{color:var(--goud-l)}
+.es-band{padding:120px 0}
+.es-band .wrap{grid-template-columns:1fr 1fr}
+.es-faci{margin-top:30px;border-top:1px solid rgba(231,205,147,.25)}
+.es-faci div{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:18px 0;border-bottom:1px solid rgba(231,205,147,.25)}
+.es-faci b{font-family:var(--fh);font-weight:500;font-size:1.65rem;color:#fff}
+.es-faci span{color:rgba(255,255,255,.66);font-size:.95rem;text-align:right}
 /* wellness */
 .es-wgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:54px}
 .es-kaart{background:#fff;border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;box-shadow:0 18px 40px -28px rgba(59,47,39,.5);transition:.3s;scroll-margin-top:140px;border:1px solid var(--rand)}
@@ -158,7 +168,9 @@ header{position:sticky;top:0;z-index:50;background:var(--creme);border-bottom:1p
 .es-regel .ic{width:52px;height:52px;border-radius:50%;background:var(--roze);color:var(--roze-d);display:grid;place-items:center}
 .es-regel b{display:block;font-family:var(--fh);font-size:1.4rem;margin-top:14px;line-height:1.2}
 .es-regel p{color:var(--muted);font-size:.95rem;margin-top:6px}
-.es-faqgrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start;margin-top:90px}
+.es-prak{background:linear-gradient(160deg,#F4EADA 0%,#F7ECE6 55%,#F1DDD8 100%)}
+.es-faqs{padding-top:120px}
+.es-faqgrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
 .es-faq{background:#fff;border:1px solid var(--rand);border-radius:var(--r);margin-bottom:12px}
 .es-faq[open]{border-color:var(--goud-l)}
 .es-faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 24px;font-family:var(--fh);font-size:1.35rem;font-weight:600;line-height:1.25}
@@ -208,8 +220,9 @@ footer{background:var(--mokka);color:rgba(255,255,255,.72);padding:70px 0 0;font
  .es-subm a{font-size:1.2rem;padding:8px 0;color:var(--ink)}
  .es-menu-extra{display:block;margin-top:26px;background:#fff;border:1px solid var(--rand);border-radius:var(--r);padding:20px}
  .es-menu-extra a{display:flex;gap:12px;align-items:center;padding:8px 0;font-size:1.1rem}.es-menu-extra svg.i{color:var(--goud)}
- .es-hero{min-height:0;padding:40px 0 120px}.es-hero .wrap{grid-template-columns:1fr;gap:40px}
- .es-hbeeld{height:520px}
+ .es-hero{padding:80px 0 140px}.es-hero::before{background:linear-gradient(90deg,rgba(43,31,23,.88) 0%,rgba(43,31,23,.7) 60%,rgba(43,31,23,.4) 100%)}
+ .es-hchip2{display:none}
+ .es-hbeeld{height:520px;margin-top:20px}.es-band{padding:90px 0}
  .es-troef .wrap{grid-template-columns:1fr 1fr}.es-troef div.t:nth-child(2){border-right:0}.es-troef div.t:nth-child(-n+2){border-bottom:1px solid var(--rand)}
  .es-over,.es-band .wrap,.es-arr,.es-tour .wrap,.es-faqgrid,.es-contact{grid-template-columns:1fr}
  .es-wgrid{grid-template-columns:1fr 1fr}.es-bgrid{grid-template-columns:repeat(3,1fr)}
@@ -220,14 +233,13 @@ footer{background:var(--mokka);color:rgba(255,255,255,.72);padding:70px 0 0;font
 @media (max-width:640px){
  body{padding-bottom:70px}section{padding:72px 0}
  .es-nav{height:84px}.es-logo img{height:70px}.es-menu{inset:84px 0 0 0}
- .es-hero{padding:30px 0 100px}.es-hero .es-ey{font-size:2rem}.es-hero h1{font-size:2.6rem}
+ .es-hero{min-height:calc(100svh - 84px);padding:50px 0 120px;align-items:flex-end;background-position:62% center}.es-hero::before{background:linear-gradient(0deg,rgba(43,31,23,.92) 0%,rgba(43,31,23,.6) 55%,rgba(43,31,23,.3) 100%)}.es-hero .es-ey{font-size:2rem}.es-hero h1{font-size:3rem}.es-hero p.sub{font-size:1.05rem}
+ .es-greview{margin-top:30px}.es-faqs{padding-top:80px}.es-faci b{font-size:1.4rem}
  .es-hero .es-knoppen .es-knop{flex:1 1 100%}
- .es-hero-cijfers{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.es-hero-cijfers div b{font-size:1.35rem}.es-hero-cijfers div span{font-size:.8rem;display:block;line-height:1.3}
  .es-nav-r{gap:8px}.es-nav-r>.es-mknop{padding:10px 14px}
  .es-hbeeld{height:420px;min-height:0}.es-hbeeld .groot{width:88%}.es-hchip{padding:10px 12px;font-size:.82rem}.es-hchip .ic{width:34px;height:34px}.es-hchip.c1{left:0;top:6%}.es-hchip.c2{right:0;bottom:4%}.es-hlogo{width:88px;height:88px;right:2%;top:-3%}.es-hlogo img{width:66px}
  .es-troef .wrap{grid-template-columns:1fr 1fr}.es-troef div.t{padding:22px 12px}
  .es-collage{height:420px}
- .es-band-lijst{grid-template-columns:1fr}
  .es-wgrid{grid-template-columns:1fr}.es-bgrid{grid-template-columns:1fr 1fr;gap:18px}.es-bn{font-size:1.4rem}
  .es-stappen{grid-template-columns:1fr}
  .es-regels{grid-template-columns:1fr}
@@ -270,26 +282,15 @@ footer{background:var(--mokka);color:rgba(255,255,255,.72);padding:70px 0 0;font
 <main id="top">
 <section class="es-hero">
   <div class="wrap">
-    <div>
+    <div class="es-hero-in">
       <span class="es-ey">Beauty meets wellness</span>
-      <h1>Jouw privé sauna en <em>beautysalon</em> in Aarschot</h1>
-      <p class="sub">Bij Essentielle zijn de sauna, het verwarmde zwembad en de relaxtuin helemaal voor jou en je gezelschap. Combineer het met een massage, een gelaatsverzorging of nieuwe nagels.</p>
+      <h1>Privé sauna <em>&amp; beauty</em> in Aarschot</h1>
+      <p class="sub">De sauna, het verwarmde zwembad en de relaxtuin zijn helemaal voor jou en je gezelschap. Combineer het met een massage, een gelaatsverzorging of nieuwe nagels.</p>
       <div class="es-knoppen">
         <a class="es-knop es-goud" href="https://www.salonkee.be/salon/essentielle-exclusive?lang=nl" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg>Reserveer online</a>
         <a class="es-knop es-lijn" href="#wellness">Bekijk ons aanbod <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
-      <div class="es-hero-cijfers">
-        <div><b>100% privé</b><span>Enkel jij en je gasten</span></div>
-        <div><b>6</b><span>wellnessformules</span></div>
-        <div><b>10</b><span>beautybehandelingen</span></div>
-      </div>
-    </div>
-    <div class="es-hbeeld">
-      <img class="groot" src="https://www.essentielle-beauty.be/files/image_stack_img-191.jpg" alt="Privé sauna bij Essentielle in Aarschot" fetchpriority="high">
-      <img class="rond" src="https://www.essentielle-beauty.be/page/files/image_stack_img-216.jpg" alt="Jacuzzi in de privé wellness">
-      <div class="es-hchip c1"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span><span><b>Volledig privé</b>De hele ruimte voor jou</span></div>
-      <div class="es-hchip c2"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12c2-2 4-2 6 0s4 2 6 0 4-2 6 0M2 18c2-2 4-2 6 0s4 2 6 0 4-2 6 0M2 6c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/></svg></span><span><b>Zwembad en relaxtuin</b>Verwarmd, het hele jaar</span></div>
-      <div class="es-hlogo"><img src="logo.png" alt=""></div>
+      <a class="es-greview" href="https://www.google.com/maps/search/?api=1&query=Essentielle+Zandstraat+11+Aarschot" target="_blank" rel="noopener"><span class="g"><svg viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg></span><span><span class="rij"><b>4,8</b><span class="st">★★★★★</span></span><small>Meer dan 110 reviews op Google</small></span></a>
     </div>
   </div>
 </section>
@@ -329,14 +330,22 @@ footer{background:var(--mokka);color:rgba(255,255,255,.72);padding:70px 0 0;font
     <div>
       <span class="es-ey">Privé sauna</span>
       <h2>De hele wellness, enkel voor jou</h2>
-      <p class="es-lead">Tijdens je verblijf is de volledige saunaruimte met alle faciliteiten uitsluitend toegankelijk voor jou en je genodigden. Je kan ook genieten van het verwarmde zwembad en de relaxtuin.</p>
-      <div class="es-band-lijst">
-        <div><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>Infraroodsauna</div><div><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12c2-2 4-2 6 0s4 2 6 0 4-2 6 0M2 18c2-2 4-2 6 0s4 2 6 0 4-2 6 0M2 6c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/></svg>Jacuzzi</div>
-        <div><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12c2-2 4-2 6 0s4 2 6 0 4-2 6 0M2 18c2-2 4-2 6 0s4 2 6 0 4-2 6 0M2 6c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/></svg>Verwarmd zwembad</div><div><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>Relaxtuin</div>
+      <p class="es-lead">Tijdens je verblijf is de volledige saunaruimte met alle faciliteiten uitsluitend toegankelijk voor jou en je genodigden.</p>
+      <div class="es-faci">
+        <div><b>Infraroodsauna</b><span>Warmte op je eigen tempo</span></div>
+        <div><b>Jacuzzi</b><span>Bubbelen met z'n tweeën</span></div>
+        <div><b>Verwarmd zwembad</b><span>Het hele jaar door</span></div>
+        <div><b>Relaxtuin</b><span>Rustig en groen</span></div>
       </div>
       <div class="es-knoppen"><a class="es-knop es-goud" href="https://www.salonkee.be/salon/essentielle-exclusive?lang=nl" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg>Reserveer de privé sauna</a></div>
     </div>
-    <div class="es-band-foto"><img src="https://www.essentielle-beauty.be/page/files/image_stack_img-227.jpg" alt="Infraroodsauna bij Essentielle" loading="lazy"><span class="tag"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Volledig privé</span></div>
+    <div class="es-hbeeld">
+      <img class="groot" src="https://www.essentielle-beauty.be/page/files/image_stack_img-227.jpg" alt="Infraroodsauna bij Essentielle" loading="lazy">
+      <img class="rond" src="https://www.essentielle-beauty.be/page/files/image_stack_img-216.jpg" alt="Jacuzzi in de privé wellness" loading="lazy">
+      <div class="es-hchip c1"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span><span><b>Volledig privé</b>De hele ruimte voor jou</span></div>
+      <div class="es-hchip c2"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12c2-2 4-2 6 0s4 2 6 0 4-2 6 0M2 18c2-2 4-2 6 0s4 2 6 0 4-2 6 0M2 6c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/></svg></span><span><b>Zwembad en relaxtuin</b>Verwarmd, het hele jaar</span></div>
+      <div class="es-hlogo"><img src="logo.png" alt=""></div>
+    </div>
   </div>
 </section>
 
@@ -400,7 +409,7 @@ footer{background:var(--mokka);color:rgba(255,255,255,.72);padding:70px 0 0;font
   </div>
 </section>
 
-<section id="praktisch">
+<section class="es-prak" id="praktisch">
   <div class="wrap">
     <div class="es-mid"><span class="es-ey">Goed om te weten</span><h2>Voor je reserveert</h2></div>
     <div class="es-regels">
@@ -409,7 +418,12 @@ footer{background:var(--mokka);color:rgba(255,255,255,.72);padding:70px 0 0;font
       <div class="es-regel"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span><b>Reservatiewaarborg</b><p>Wordt niet terugbetaald en blijft 3 maanden geldig.</p></div>
       <div class="es-regel"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 7a7 7 0 1 0 0 10M4 10h10M4 14h10"/></svg></span><b>Cash betalen</b><p>We hebben geen Bancontact, zo vermijden we kosten.</p></div>
     </div>
-    <div class="es-faqgrid" id="faq">
+  </div>
+</section>
+
+<section class="es-faqs" id="faq" style="padding-bottom:100px">
+  <div class="wrap">
+    <div class="es-faqgrid">
       <div><span class="es-ey">Vragen</span><h2>Veelgestelde vragen</h2><p class="es-lead">Staat je vraag er niet tussen? Bel Hilde op 0485 85 81 86.</p>
         <div class="es-knoppen"><a class="es-knop es-wit" href="https://www.facebook.com/privewellnessaarschot/reviews" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>Lees onze reviews op Facebook</a></div></div>
       <div><details class="es-faq"><summary>Is de sauna echt privé?<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Ja. Tijdens je verblijf zijn de saunaruimte, het verwarmde zwembad en de relaxtuin enkel toegankelijk voor jou en je genodigden.</p></details><details class="es-faq"><summary>Hoe reserveer ik?<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Online via Salonkee, of je belt Hilde op 0485 85 81 86. Het privé complex huur je enkel op reservatie.</p></details><details class="es-faq"><summary>Kan ik mijn afspraak verplaatsen?<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Eén keer, en minstens 14 dagen voor je afspraak. De reservatiewaarborg wordt niet terugbetaald, maar blijft 3 maanden geldig. Annuleer je niet op tijd, dan rekenen we het volledige bedrag aan.</p></details><details class="es-faq"><summary>Kan ik met Bancontact betalen?<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Nee. We hebben geen Bancontact en vragen om cash te betalen. Zo vermijden we extra kosten.</p></details><details class="es-faq"><summary>Waar kan ik parkeren?<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Gratis, voor de deur. Je vindt ons net buiten het centrum van Aarschot, vlak aan de op- en afrit van de E40. Neem de straat tegenover café Crowes, dat is de Zandstraat.</p></details></div>
