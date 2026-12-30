@@ -70,9 +70,11 @@ header:not(.vast) .es-mtel{background:rgba(255,255,255,.14);color:#fff}
 .es-mknop{display:none}.es-mtel{display:none;width:46px;height:46px;border-radius:50%;background:var(--roze);color:var(--roze-d);place-items:center}
 .es-burger{display:none;width:46px;height:46px;border-radius:50%;border:1px solid var(--rand);background:#fff;color:var(--ink);cursor:pointer;place-items:center}.es-burger svg.i{width:22px;height:22px}
 /* hero */
-.es-hero{position:relative;margin-top:-161px;min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:230px 0 170px;background:#3b2c21 url('https://www.essentielle-beauty.be/files/image_stack_img-191.jpg') center 55%/cover;color:#fff;overflow:hidden}
+.es-hero{position:relative;margin-top:-161px;min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:230px 0 170px;background:#3b2c21 url('hero-poster.jpg') center/cover;color:#fff;overflow:hidden}
 .es-hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(43,31,23,.88) 0%,rgba(43,31,23,.62) 45%,rgba(43,31,23,.15) 100%),linear-gradient(0deg,rgba(43,31,23,.55) 0%,rgba(43,31,23,0) 40%),linear-gradient(180deg,rgba(43,31,23,.6) 0%,rgba(43,31,23,0) 28%)}
 .es-hero .wrap{position:relative}
+.es-hvid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% center}
+.es-hero::before{z-index:1}.es-hero .wrap{z-index:2}
 .es-hero-in{max-width:680px}
 .es-hero .es-ey{font-size:2.6rem;color:var(--goud-l)}.es-hero .es-ey::after{background:var(--goud-l)}
 .es-hero h1{font-size:clamp(3rem,6.2vw,5.6rem);line-height:1;color:#fff}
@@ -288,6 +290,7 @@ footer{background:var(--mokka);color:rgba(255,255,255,.72);padding:70px 0 0;font
 </div></header>
 <main id="top">
 <section class="es-hero">
+  <video class="es-hvid" autoplay muted loop playsinline preload="auto" poster="hero-poster.jpg" aria-hidden="true"><source src="hero.mp4" type="video/mp4"></video>
   <div class="wrap">
     <div class="es-hero-in">
       <span class="es-ey">Beauty meets wellness</span>
