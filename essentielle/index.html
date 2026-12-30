@@ -70,10 +70,9 @@ header:not(.vast) .es-mtel{background:rgba(255,255,255,.14);color:#fff}
 .es-mknop{display:none}.es-mtel{display:none;width:46px;height:46px;border-radius:50%;background:var(--roze);color:var(--roze-d);place-items:center}
 .es-burger{display:none;width:46px;height:46px;border-radius:50%;border:1px solid var(--rand);background:#fff;color:var(--ink);cursor:pointer;place-items:center}.es-burger svg.i{width:22px;height:22px}
 /* hero */
-.es-hero{position:relative;margin-top:-161px;min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:230px 0 170px;background:#3b2c21 url('hero-poster.jpg') center/cover;color:#fff;overflow:hidden}
+.es-hero{position:relative;margin-top:-161px;min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:230px 0 170px;background:#3b2c21 url('tour.jpg') center/cover;color:#fff;overflow:hidden}
 .es-hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(43,31,23,.88) 0%,rgba(43,31,23,.62) 45%,rgba(43,31,23,.15) 100%),linear-gradient(0deg,rgba(43,31,23,.55) 0%,rgba(43,31,23,0) 40%),linear-gradient(180deg,rgba(43,31,23,.6) 0%,rgba(43,31,23,0) 28%)}
 .es-hero .wrap{position:relative}
-.es-hvid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% center}
 .es-hero::before{z-index:1}.es-hero .wrap{z-index:2}
 .es-hero-in{max-width:680px}
 .es-hero .es-ey{font-size:2.6rem;color:var(--goud-l)}.es-hero .es-ey::after{background:var(--goud-l)}
@@ -168,8 +167,8 @@ header:not(.vast) .es-mtel{background:rgba(255,255,255,.14);color:#fff}
 .es-quote span{display:block;font-family:var(--fs);font-size:1.9rem;color:var(--roze-d);margin-top:4px}
 /* tour */
 .es-tour{background:var(--zand)}
-.es-tour .wrap{display:grid;grid-template-columns:.75fr 1.25fr;gap:56px;align-items:center}
-.es-tour-frame{border-radius:var(--r);overflow:hidden;aspect-ratio:16/10;background:#e9dcc6;border:8px solid #fff;box-shadow:0 30px 70px -40px rgba(59,47,39,.5);position:relative}
+.es-tour .es-mid{margin-bottom:50px}
+.es-tour-frame{border-radius:28px;overflow:hidden;aspect-ratio:16/8.5;background:#e9dcc6;border:8px solid #fff;box-shadow:0 30px 70px -40px rgba(59,47,39,.5);position:relative}
 .es-tour-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 /* praktisch */
 .es-regels{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:50px}
@@ -242,7 +241,7 @@ footer{background:var(--mokka);color:rgba(255,255,255,.72);padding:70px 0 0;font
 @media (max-width:640px){
  body{padding-bottom:70px}section{padding:72px 0}
  .es-nav{height:84px}.es-logo img{height:70px}.es-menu{inset:84px 0 0 0}
- .es-hero{margin-top:-85px;min-height:100svh;padding:150px 0 120px;align-items:flex-end;background-position:62% center}.es-hero::before{background:linear-gradient(0deg,rgba(43,31,23,.92) 0%,rgba(43,31,23,.6) 55%,rgba(43,31,23,.3) 100%)}.es-hero .es-ey{font-size:2rem}.es-hero h1{font-size:3rem}.es-hero p.sub{font-size:1.05rem}
+ .es-hero{margin-top:-85px;min-height:100svh;padding:150px 0 120px;align-items:flex-end;background-position:22% center}.es-hero::before{background:linear-gradient(0deg,rgba(43,31,23,.92) 0%,rgba(43,31,23,.6) 55%,rgba(43,31,23,.3) 100%)}.es-hero .es-ey{font-size:2rem}.es-hero h1{font-size:3rem}.es-hero p.sub{font-size:1.05rem}
  .es-greview{margin-top:30px}.es-faqs{padding-top:80px}.es-faci b{font-size:1.4rem}
  .es-hero .es-knoppen .es-knop{flex:1 1 100%}
  .es-nav-r{gap:8px}.es-nav-r>.es-mknop{padding:10px 14px}
@@ -251,7 +250,7 @@ footer{background:var(--mokka);color:rgba(255,255,255,.72);padding:70px 0 0;font
  .es-collage{height:420px}
  .es-wgrid{grid-template-columns:1fr}.es-bgrid{grid-template-columns:1fr 1fr;gap:18px}.es-bn{font-size:1.4rem}
  .es-stappen{grid-template-columns:1fr}
- .es-regels{grid-template-columns:1fr}
+ .es-regels{grid-template-columns:1fr}.es-tour-frame{aspect-ratio:1/1;border-width:6px}
  .es-contact-in{padding:40px 24px}.es-map{min-height:340px}
  .es-cta{padding:44px 24px}.es-cta .es-knoppen{width:100%}
  .es-fgrid{grid-template-columns:1fr}.es-faq summary{font-size:1.25rem;padding:18px 20px}
@@ -290,7 +289,6 @@ footer{background:var(--mokka);color:rgba(255,255,255,.72);padding:70px 0 0;font
 </div></header>
 <main id="top">
 <section class="es-hero">
-  <video class="es-hvid" autoplay muted loop playsinline preload="auto" poster="hero-poster.jpg" aria-hidden="true"><source src="hero.mp4" type="video/mp4"></video>
   <div class="wrap">
     <div class="es-hero-in">
       <span class="es-ey">Beauty meets wellness</span>
@@ -413,9 +411,9 @@ footer{background:var(--mokka);color:rgba(255,255,255,.72);padding:70px 0 0;font
 
 <section class="es-tour" id="tour">
   <div class="wrap">
-    <div><span class="es-ey">Virtuele tour</span><h2>Kijk al eens rond</h2><p class="es-lead">Wandel in 3D door de sauna, het zwembad en de relaxruimte, nog voor je reserveert.</p>
-      <div class="es-knoppen"><a class="es-knop es-wit" href="https://my.matterport.com/show/?m=HM99vhNE641" target="_blank" rel="noopener">Open de tour op volledig scherm</a></div></div>
+    <div class="es-mid"><span class="es-ey">Virtuele tour</span><h2>Kijk al eens rond in de wellness</h2><p class="es-lead">Wandel in 3D door de sauna, het zwembad en de relaxruimte, nog voor je reserveert.</p></div>
     <div class="es-tour-frame"><iframe src="https://my.matterport.com/show/?m=HM99vhNE641&amp;play=0" title="Virtuele tour Essentielle" allow="fullscreen; xr-spatial-tracking" loading="lazy"></iframe></div>
+    <div class="es-knoppen" style="justify-content:center;margin-top:30px"><a class="es-knop es-wit" href="https://my.matterport.com/show/?m=HM99vhNE641" target="_blank" rel="noopener">Open de tour op volledig scherm</a></div>
   </div>
 </section>
 
